@@ -1,4 +1,4 @@
-# Welcome to the "new" pym4 
+# pym4 
 
 The "new" pym4 should not be confused the an "older" [pym4](https://github.com/luser/pym4), which is an unfinished early prototype. The "new" pym4 is a near-complete GNU m4 1.4 replacement, whereas the "older [pym4](https://github.com/luser/pym4) wouldn't be able to run [Circuit Macros](https://www.ece.uwaterloo.ca/~aplevich/Circuit_macros/) at all.
 
