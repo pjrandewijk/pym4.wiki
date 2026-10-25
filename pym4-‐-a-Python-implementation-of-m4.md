@@ -2,7 +2,7 @@ Welcome to the pym4 wiki!
 
 The "new" pym4 should not be confused the an "older" [pym4](https://github.com/luser/pym4), which is an unfinished early prototype. The "new" pym4 is a near-complete GNU m4 1.4 replacement, whereas the "older [pym4](https://github.com/luser/pym4) wouldn't be able to run [Circuit Macros](https://www.ece.uwaterloo.ca/~aplevich/Circuit_macros/) at all.
 
-| | [pym4](https://github.com/luser/pym4) |  |
+| | "Old" [pym4](https://github.com/luser/pym4) | "New" pym4 |
 |---|---|---|
 | Status | Last change 12 years ago, single author; written for Mozilla's `configure.in` | Active; written to run Circuit Macros |
 | Python version | Python 2 only (uses `.next()`) | Python 3 |
